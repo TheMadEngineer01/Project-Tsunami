@@ -1,0 +1,18 @@
+# Third-party notices
+
+The three installation choices share the Project Tsunami runtime, profiles, six editable catalogs and documentation. The coexistence package supplies the Tsunami UMM adapter and BepInEx bridge. Obtain each required loader separately. The game, loader installers, proxies and external libraries remain outside the packages. The [SBOM](SBOM.json) identifies both project binaries and external components.
+
+SteamPreloader.cfg, Config.xml and doorstop_config.ini provide setup values for their respective loaders. External keys, schemas, defaults and entry point names retain their applicable terms. See [file coverage](SOURCE-SCOPE.json).
+
+| Component | Upstream and terms | Role |
+| --- | --- | --- |
+| BepInEx 5.4.23.5 x64 | Bepis and contributors. The exact v5.4.23.5 tag carries an MIT notice. Other branches display different terms. [Tagged notice](https://raw.githubusercontent.com/BepInEx/BepInEx/v5.4.23.5/LICENSE) | Separate loader download |
+| HarmonyX 2.9.0.0 | BepInEx and HarmonyX contributors. MIT. [HarmonyX 2.9.0 notice](https://github.com/BepInEx/HarmonyX/blob/v2.9.0/LICENSE) | Runtime patch provider through BepInEx |
+| Unity Mod Manager 0.33.4 | newman55 and contributors. The upstream source carries an MIT notice. Retain each separately supplied component's applicable terms. [UMM source notice](https://github.com/newman55/unity-mod-manager/blob/master/LICENSE) · [Official distribution](https://www.nexusmods.com/site/mods/21) | Separate loader download and local build reference |
+| Harmony 2.2.2.0 and dnlib 3.1.0 | Andreas Pardeike and dnlib contributors respectively. MIT. [Harmony notice](https://github.com/pardeike/Harmony/blob/v2.2.2.0/LICENSE) · [dnlib notice](https://github.com/0xd4d/dnlib/blob/v3.1.0/LICENSE.txt) | Local UMM provider and bootstrap dependency |
+| Unity Doorstop and UMM's WinHTTP proxy | BepInEx's tested release identifies Doorstop 4.5.0. Doorstop 4 is LGPL 2.1. Use the UMM proxy from its original installer. Confirm the exact proxy source and applicable notice before any separate redistribution. [BepInEx release](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) · [Unity Doorstop terms](https://github.com/NeighTools/UnityDoorstop#license) | Local loader bootstrap |
+| Torment 1.1.0 and OEI assemblies | inXile Entertainment and its applicable licensors. Consult the game-specific EULA, including the terms applicable to runtime modifications. [Torment manual and EULA](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39) | Proprietary installed game and library/API references |
+| Unity 5.4 Mono runtime, system libraries, Wwise | Unity, Mono and their component rights holders, and Audiokinetic, respectively. These are supplied by the installed game under its applicable terms. [Unity legal terms](https://unity.com/legal) · [Audiokinetic licensing](https://www.audiokinetic.com/en/licensing/) | Game-supplied engine, managed runtime and audio middleware |
+| .NET SDK 11.0.101 and Python 3.10 or later | Microsoft and .NET contributors, and Python Software Foundation and contributors. The .NET SDK source carries an MIT notice. Python's distribution includes the PSF license and historical notices. [SDK source notice](https://github.com/dotnet/sdk/blob/main/LICENSE.TXT) · [Python license](https://docs.python.org/3/license.html) | Build tools only |
+
+The historical TidesLoader code and archives, Shinkansen's table, Cheat Engine application, stock and modified game binaries, and game imagery remain outside the 5.1.0 packages. See the [attribution](ATTRIBUTION.md) and [permissions](PERMISSIONS.md) records.

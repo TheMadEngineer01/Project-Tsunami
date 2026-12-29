@@ -1,0 +1,2067 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:23dc03b3-7a84-5310-bc0c-0ea74b587bea",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "Project Tsunami — The Last Castoff’s Toolkit",
+      "version": "5.1.0",
+      "bom-ref": "tsunami:5.1.0",
+      "description": "Windows x64 mod for Torment: Tides of Numenera 1.1.0 on GOG and Steam. Each installer manifest identifies its subset of the project components. The game, loaders and build tools are separate dependencies."
+    }
+  },
+  "components": [
+    {
+      "type": "framework",
+      "bom-ref": "runtime:loader:bepinex",
+      "name": "BepInEx win-x64 stock archive",
+      "version": "5.4.23.5",
+      "description": "External standalone loader supporting the BepInEx adapter. Embedded dependencies in the stock upstream archive retain their own terms.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82f9878551030f54657792c0740d9d51a09500eeae1fba21106b0c441e6732c4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/BepInEx/BepInEx/blob/v5.4.23.5/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5"
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/BepInEx/BepInEx/blob/v5.4.23.5/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:core",
+      "name": "BepInEx.dll",
+      "version": "5.4.23.5",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8255b28902886085c578b9e427d3073c97002db85176d2090cdeda90ef14ce70"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/BepInEx/BepInEx/blob/v5.4.23.5/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/BepInEx/BepInEx/blob/v5.4.23.5/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:preloader",
+      "name": "BepInEx.Preloader.dll",
+      "version": "5.4.23.5",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "55d3895351a9d16b63b6f35f1c01b44ac650979e853d0bd3a442b92a082af64f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/BepInEx/BepInEx/blob/v5.4.23.5/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/BepInEx/BepInEx/blob/v5.4.23.5/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:harmonyx",
+      "name": "HarmonyX (0Harmony.dll)",
+      "version": "2.9.0.0",
+      "description": "Observed CLR assembly version in the exact BepInEx archive. The tagged BepInEx README still names an earlier dependency version.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1a21cc03424fc82c3dd1346905d16494536b9595ae4162228d99fb7c285c1031"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/BepInEx/HarmonyX/blob/v2.9.0/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/BepInEx/HarmonyX/tree/v2.9.0"
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/BepInEx/HarmonyX/blob/v2.9.0/LICENSE"
+        },
+        {
+          "type": "documentation",
+          "url": "https://github.com/BepInEx/BepInEx/blob/v5.4.23.5/README.md"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:harmony20",
+      "name": "0Harmony20.dll",
+      "version": "2.0.0.0",
+      "description": "External interoperability member in the exact BepInEx stock archive. Retain upstream package notices.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c755a5ab2712915a32f9a850d580a8c1b70ff1653bc76600f2767aa8ffccc663"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:harmony-wrapper",
+      "name": "BepInEx.Harmony.dll",
+      "version": "2.0.0.0",
+      "description": "External interoperability member in the exact BepInEx stock archive. Retain upstream package notices.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "00c8f2ac48593e4d45ce4eb26ce4e68b18113c5c489b38b8bf0850f65830d601"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:harmony-interop",
+      "name": "HarmonyXInterop.dll",
+      "version": "1.0.0.0",
+      "description": "External interoperability member in the exact BepInEx stock archive. Retain upstream package notices.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ce1342d3afa0334b59a3e38c0aed15e162b9abe9d46f95f34be44af47f3b493"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:doorstop",
+      "name": "Unity Doorstop WinHTTP proxy",
+      "version": "4.5.0",
+      "description": "Exact proxy supplied by the qualified BepInEx archive. Upstream Doorstop 4 documents LGPL version 2.1.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8c6cdbc38836dee87e3368f5de1994d7c0ccebf29e4ce7aba3c0981f9375412c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License v2.1",
+            "url": "https://github.com/NeighTools/UnityDoorstop/blob/v4.5.0/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/NeighTools/UnityDoorstop/tree/v4.5.0"
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/NeighTools/UnityDoorstop/blob/v4.5.0/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:mono.cecil.dll",
+      "name": "Mono.Cecil.dll",
+      "version": "0.10.4.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:mono.cecil.mdb.dll",
+      "name": "Mono.Cecil.Mdb.dll",
+      "version": "0.10.4.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:mono.cecil.pdb.dll",
+      "name": "Mono.Cecil.Pdb.dll",
+      "version": "0.10.4.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:mono.cecil.rocks.dll",
+      "name": "Mono.Cecil.Rocks.dll",
+      "version": "0.10.4.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/jbevain/cecil/blob/0.10.4/LICENSE.txt"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:monomod.runtimedetour.dll",
+      "name": "MonoMod.RuntimeDetour.dll",
+      "version": "22.1.29.1",
+      "description": "Observed CLR assembly version in the exact BepInEx archive.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/MonoMod/MonoMod/blob/v22.01.29.01/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/MonoMod/MonoMod/blob/v22.01.29.01/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:bepinex:monomod.utils.dll",
+      "name": "MonoMod.Utils.dll",
+      "version": "22.1.29.1",
+      "description": "Observed CLR assembly version in the exact BepInEx archive.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/MonoMod/MonoMod/blob/v22.01.29.01/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/MonoMod/MonoMod/blob/v22.01.29.01/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-bepinex-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:package",
+          "value": "BepInEx_win_x64_5.4.23.5.zip"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "BepInEx only"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "runtime:loader:umm",
+      "name": "Unity Mod Manager stock installer archive",
+      "version": "0.33.4",
+      "description": "External upstream installer. Only the separately verified CLR2 profile is used by this release. The upstream source notice covers UMM itself.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82e56d1bd935281f36796ef173160bfaf387ee3c361cd2922eb0009b1702e74a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.nexusmods.com/site/mods/21"
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/newman55/unity-mod-manager/blob/master/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-umm-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "Unity Mod Manager only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:umm:core",
+      "name": "UnityModManager.dll",
+      "version": "0.33.4.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c5ed5617457f597d7befb272f9fe311d7128c647fd427a114c197bea13475239"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/newman55/unity-mod-manager/blob/master/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.nexusmods.com/site/mods/21"
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/newman55/unity-mod-manager/blob/master/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-umm-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "Unity Mod Manager only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:umm:harmony",
+      "name": "0Harmony.dll",
+      "version": "2.2.2.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9611251f080e4855cd9d5fa54b5e56034df25b70b374c49ba09550b08a1bf875"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/pardeike/Harmony/blob/v2.2.2.0/LICENSE"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pardeike/Harmony/tree/v2.2.2.0"
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/pardeike/Harmony/blob/v2.2.2.0/LICENSE"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-umm-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "Unity Mod Manager only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:umm:dnlib",
+      "name": "dnlib.dll",
+      "version": "3.1.0.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "54c7968cfbdda0e9fddfa0f844d2dbef3bb3a5a4d2d7462d5413eac3fd0614ca"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/0xd4d/dnlib/blob/v3.1.0/LICENSE.txt"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/0xd4d/dnlib/tree/v3.1.0"
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/0xd4d/dnlib/blob/v3.1.0/LICENSE.txt"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-umm-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "Unity Mod Manager only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "runtime:umm:winhttp-proxy",
+      "name": "Unity Mod Manager x64 WinHTTP proxy",
+      "description": "Original UMM stock installer member UnityModManagerInstaller/winhttp_x64.dll. Its bytes match the separately verified BepInEx proxy, but UMM upstream source and applicable notice provenance is not independently established.",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8c6cdbc38836dee87e3368f5de1994d7c0ccebf29e4ce7aba3c0981f9375412c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.nexusmods.com/site/mods/21"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-umm-bootstrap"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:licenseProvenance",
+          "value": "OPEN"
+        },
+        {
+          "name": "projecttsunami:alternative",
+          "value": "Unity Mod Manager only"
+        },
+        {
+          "name": "projecttsunami:bundled",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:gogdev:tidesofnumenera.exe",
+      "name": "TidesOfNumenera.exe",
+      "version": "Torment 1.1.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "343797d4113595505fb7f501860661d497519d92b43260583deffb551d100d6f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefront",
+          "value": "gogdev"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:gogdev:assembly-csharp.dll",
+      "name": "Assembly-CSharp.dll",
+      "version": "Torment 1.1.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "657cfe1dde9d3b9abdcd4f3703e58acfee3fa1959fa53e5af338524fd0f49a22"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefront",
+          "value": "gogdev"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:gogdev:assembly-csharp-firstpass.dll",
+      "name": "Assembly-CSharp-firstpass.dll",
+      "version": "Torment 1.1.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6c16778e0e4f0c79f16ccc424dd9589e9f8a964acc63f15426f11040affd22d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefront",
+          "value": "gogdev"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "game:gogdev",
+      "name": "Torment: Tides of Numenera (gogdev)",
+      "version": "1.1.0",
+      "description": "User-supplied original game installation. The listed hashes identify the tested baseline files.",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.inxile-entertainment.com/torment"
+        },
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:steam:tidesofnumenera.exe",
+      "name": "TidesOfNumenera.exe",
+      "version": "Torment 1.1.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "507d1cdbd07841415c683f423e72c34488b9cdab6cf1ae59f35a67e307c1a3d2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefront",
+          "value": "steam"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:steam:assembly-csharp.dll",
+      "name": "Assembly-CSharp.dll",
+      "version": "Torment 1.1.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "677cb9884b3adc18a65005d37a55784164821f484f970339cd15297105686664"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefront",
+          "value": "steam"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:steam:assembly-csharp-firstpass.dll",
+      "name": "Assembly-CSharp-firstpass.dll",
+      "version": "Torment 1.1.0",
+      "scope": "optional",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "59a4f58568ca57229dea6648d653875986713eee5bcc878cba0b619fb91a37cc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefront",
+          "value": "steam"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "game:steam",
+      "name": "Torment: Tides of Numenera (steam)",
+      "version": "1.1.0",
+      "description": "User-supplied original game installation. The listed hashes identify the tested baseline files.",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.inxile-entertainment.com/torment"
+        },
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "game:unity",
+      "name": "Unity game runtime",
+      "version": "5.4.1p3",
+      "description": "Game-supplied archived Unity build observed in both native startup logs. Components remain governed by their applicable terms.",
+      "scope": "required",
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://unity.com/legal"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:unity:engine",
+      "name": "UnityEngine.dll",
+      "version": "0.0.0.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7984a6dcb281d2ff3c08f841cb4a7cb06ea42e679d8c87b9a9d0573c9a74cadb"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://unity.com/legal"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:unity:ui",
+      "name": "UnityEngine.UI.dll",
+      "version": "1.0.0.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3a78832bb3087094be59fbe726315fe0fcd03ffaa05a7f317fdf54b98f60c8b1"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://unity.com/legal"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "game:mono",
+      "name": "Game-supplied Unity Mono / CLR2",
+      "version": "2.0.50727.1433",
+      "description": "Reported managed runtime version. Exact Mono upstream source revisions and license details for this historical Unity build are not independently verified.",
+      "scope": "required",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://www.mono-project.com/docs/faq/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:mono:mono.dll",
+      "name": "mono.dll",
+      "version": "1.0.0.1",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0b3fccbdaa12d8f6687f92475b8cd14ab723c9c8e4af13be0b815589ebb0a652"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://www.mono-project.com/docs/faq/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:mono:mscorlib.dll",
+      "name": "mscorlib.dll",
+      "version": "2.0.0.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "89c5ea0188982f510a97e349790966b5429a24335a573e1387c1ce488bf5138e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://www.mono-project.com/docs/faq/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:mono:system.dll",
+      "name": "System.dll",
+      "version": "2.0.0.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "002971a7516b6658ab776d834367f9fa4fb9b2005fcb427fea1fc505ecfe692f"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://www.mono-project.com/docs/faq/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:mono:system.core.dll",
+      "name": "System.Core.dll",
+      "version": "3.5.0.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f8f137b37517a35e32d26b7b9942be02c4d3464731afc1e880a9b13b5438b023"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://www.mono-project.com/docs/faq/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:mono:system.xml.dll",
+      "name": "System.Xml.dll",
+      "version": "2.0.0.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8c3d19992320c28c2f1c1194a74f731bf3e979a36d40dba3f8e6a4b2e502a619"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://www.mono-project.com/docs/faq/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "game:oei",
+      "name": "Game-supplied OEI managed libraries",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Torment game terms and applicable third-party notices",
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:oei:oeiformats.dll",
+      "name": "OEIFormats.dll",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9d325864b1311e08598143ccea19b93497b668ae7294bbb49a104ffe94f132d7"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:oei:oeicommon.dll",
+      "name": "OEICommon.dll",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "03e10779f4ed9fb350e4cbd44f965685f266fc47c51dec267b434da0bc607e5d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/manuals/Torment_Tides_of_Numenera_-_Traveler%27s_Guide_%28Manual%29.pdf?t=1690306216#page=39"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "game:wwise",
+      "name": "Audiokinetic Wwise audio runtime",
+      "description": "Game-supplied audio middleware found in both installations. This is installed-game context and a private TidesLoader compatibility test dependency. It is not an additional unified-mod assembly reference.",
+      "scope": "optional",
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://www.audiokinetic.com/en/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:wwise:aksoundengine.dll",
+      "name": "AkSoundEngine.dll",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8dd2fb43e81674c0c9a3753caa4a25f3567481b5df7c0e812a1ffee9cfc37cec"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://www.audiokinetic.com/en/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:wwise:akflanger.dll",
+      "name": "AkFlanger.dll",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5c3f5f2342bc01f98fa68fb2ee2d914b458662fc5ec89f5f2657736628f5e73b"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://www.audiokinetic.com/en/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:wwise:akguitardistortion.dll",
+      "name": "AkGuitarDistortion.dll",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "159ae5b2344c22f178f72fa1c38eb3860fef56dd4846ec32f92b9b43cbdac37f"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://www.audiokinetic.com/en/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:wwise:akharmonizer.dll",
+      "name": "AkHarmonizer.dll",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d6aeae63284a818fad6c053b64aeec64dd7f923c4f60cf5920132cbdfd30da70"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://www.audiokinetic.com/en/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "game:wwise:akpitchshifter.dll",
+      "name": "AkPitchShifter.dll",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "74cb4ae3e13254819c5d16182385cd0859a99d04899fd98f6deeacc7944b072f"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://www.audiokinetic.com/en/licensing/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-installed-game"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:storefronts",
+          "value": "GOG and Steam"
+        },
+        {
+          "name": "projecttsunami:role",
+          "value": "game-supplied file"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "build:dotnet",
+      "name": "Microsoft .NET SDK",
+      "version": "11.0.101",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "918cd72751776db91ae11360944a7a559235320d243751321ed04bcaa390a962"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/dotnet/sdk/blob/main/LICENSE.TXT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/dotnet/sdk/blob/main/LICENSE.TXT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-build-tool"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:hashSubject",
+          "value": "dotnet.exe"
+        },
+        {
+          "name": "projecttsunami:versionBasis",
+          "value": ".NET SDK installation version"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "build:roslyn",
+      "name": "Roslyn C# compiler (csc.dll)",
+      "version": "11.0.101",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "92fb38c7fb870452872733c4a52e99bc8541a31645db47966b3f7d3533c78cb5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://github.com/dotnet/roslyn/blob/main/License.txt"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://github.com/dotnet/roslyn/blob/main/License.txt"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-build-tool"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:hashSubject",
+          "value": "csc.dll"
+        },
+        {
+          "name": "projecttsunami:versionBasis",
+          "value": ".NET SDK installation version"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "build:python",
+      "name": "CPython",
+      "version": "3.13.14",
+      "scope": "excluded",
+      "licenses": [
+        {
+          "license": {
+            "id": "Python-2.0",
+            "url": "https://docs.python.org/3.13/license.html"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "license",
+          "url": "https://docs.python.org/3.13/license.html"
+        }
+      ],
+      "properties": [
+        {
+          "name": "projecttsunami:placement",
+          "value": "external-build-tool"
+        },
+        {
+          "name": "projecttsunami:publication",
+          "value": "not-in-release"
+        },
+        {
+          "name": "projecttsunami:buildRequirement",
+          "value": "Python 3.10 or later"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "project:ProjectTsunami.BepInEx.dll",
+      "name": "ProjectTsunami.BepInEx.dll",
+      "version": "5.1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4e57c11e617e7d9334417911d1e296e3c5f47f545a62506fff01bb267c23b01a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "project:ProjectTsunami.Runtime.dll",
+      "name": "ProjectTsunami.Runtime.dll",
+      "version": "5.1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e9390b366ced8872b515cc58317e3c2d6e64eff9ffa093464b739d7e63ba8f0f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "project:ProjectTsunami.UnityModManager.dll",
+      "name": "ProjectTsunami.UnityModManager.dll",
+      "version": "5.1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ab6d227a07f3f560fa60df455eee2278534e3d7f31ab4686eab9c01f6871d7a0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "project:ProjectTsunami.LoaderCoexistence.dll",
+      "name": "ProjectTsunami.LoaderCoexistence.dll",
+      "version": "5.1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "253d7e73dde5427754d9cd15b8227c13eb73aa4703161239c12fbcf7997336cb"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "runtime:loader:bepinex",
+      "dependsOn": [
+        "runtime:bepinex:core",
+        "runtime:bepinex:preloader",
+        "runtime:bepinex:harmonyx",
+        "runtime:bepinex:harmony20",
+        "runtime:bepinex:harmony-wrapper",
+        "runtime:bepinex:harmony-interop",
+        "runtime:bepinex:doorstop",
+        "runtime:bepinex:mono.cecil.dll",
+        "runtime:bepinex:mono.cecil.mdb.dll",
+        "runtime:bepinex:mono.cecil.pdb.dll",
+        "runtime:bepinex:mono.cecil.rocks.dll",
+        "runtime:bepinex:monomod.runtimedetour.dll",
+        "runtime:bepinex:monomod.utils.dll"
+      ]
+    },
+    {
+      "ref": "runtime:loader:umm",
+      "dependsOn": [
+        "runtime:umm:core",
+        "runtime:umm:harmony",
+        "runtime:umm:dnlib",
+        "runtime:umm:winhttp-proxy"
+      ]
+    },
+    {
+      "ref": "game:gogdev",
+      "dependsOn": [
+        "game:gogdev:tidesofnumenera.exe",
+        "game:gogdev:assembly-csharp.dll",
+        "game:gogdev:assembly-csharp-firstpass.dll",
+        "game:unity",
+        "game:mono",
+        "game:oei",
+        "game:wwise"
+      ]
+    },
+    {
+      "ref": "game:steam",
+      "dependsOn": [
+        "game:steam:tidesofnumenera.exe",
+        "game:steam:assembly-csharp.dll",
+        "game:steam:assembly-csharp-firstpass.dll",
+        "game:unity",
+        "game:mono",
+        "game:oei",
+        "game:wwise"
+      ]
+    },
+    {
+      "ref": "game:unity",
+      "dependsOn": [
+        "game:unity:engine",
+        "game:unity:ui"
+      ]
+    },
+    {
+      "ref": "game:mono",
+      "dependsOn": [
+        "game:mono:mono.dll",
+        "game:mono:mscorlib.dll",
+        "game:mono:system.dll",
+        "game:mono:system.core.dll",
+        "game:mono:system.xml.dll"
+      ]
+    },
+    {
+      "ref": "game:oei",
+      "dependsOn": [
+        "game:oei:oeiformats.dll",
+        "game:oei:oeicommon.dll"
+      ]
+    },
+    {
+      "ref": "game:wwise",
+      "dependsOn": [
+        "game:wwise:aksoundengine.dll",
+        "game:wwise:akflanger.dll",
+        "game:wwise:akguitardistortion.dll",
+        "game:wwise:akharmonizer.dll",
+        "game:wwise:akpitchshifter.dll"
+      ]
+    },
+    {
+      "ref": "build:dotnet",
+      "dependsOn": [
+        "build:roslyn"
+      ]
+    },
+    {
+      "ref": "tsunami:5.1.0",
+      "dependsOn": [
+        "project:ProjectTsunami.BepInEx.dll",
+        "project:ProjectTsunami.Runtime.dll",
+        "project:ProjectTsunami.UnityModManager.dll",
+        "project:ProjectTsunami.LoaderCoexistence.dll"
+      ]
+    }
+  ]
+}

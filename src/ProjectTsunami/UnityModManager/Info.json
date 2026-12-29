@@ -1,0 +1,9 @@
+{
+  "Id": "Project.Tsunami",
+  "DisplayName": "Project Tsunami",
+  "Author": "The Mad Engineer",
+  "Version": "5.1.0",
+  "ManagerVersion": "0.33.4",
+  "AssemblyName": "ProjectTsunami.UnityModManager.dll",
+  "EntryMethod": "ProjectTsunami.UnityModManager.Entry.Load"
+}
