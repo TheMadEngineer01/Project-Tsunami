@@ -1,0 +1,96 @@
+{
+  "Schema": 1,
+  "Version": "6.0.0",
+  "ReferenceCatalog": [
+    {
+      "Name": "mscorlib.dll",
+      "Root": "GameManaged",
+      "Length": 2590208,
+      "Sha256": "89C5EA0188982F510A97E349790966B5429A24335A573E1387C1CE488BF5138E"
+    },
+    {
+      "Name": "System.dll",
+      "Root": "GameManaged",
+      "Length": 1679360,
+      "Sha256": "002971A7516B6658AB776D834367F9FA4FB9B2005FCB427FEA1FC505ECFE692F"
+    },
+    {
+      "Name": "System.Core.dll",
+      "Root": "GameManaged",
+      "Length": 297472,
+      "Sha256": "F8F137B37517A35E32D26B7B9942BE02C4D3464731AFC1E880A9B13B5438B023"
+    },
+    {
+      "Name": "UnityEngine.dll",
+      "Root": "GameManaged",
+      "Length": 1113600,
+      "Sha256": "7984A6DCB281D2FF3C08F841CB4A7CB06EA42E679D8C87B9A9D0573C9A74CADB"
+    },
+    {
+      "Name": "Assembly-CSharp.dll",
+      "Root": "GameManaged",
+      "Length": 7429120,
+      "Sha256": "657CFE1DDE9D3B9ABDCD4F3703E58ACFEE3FA1959FA53E5AF338524FD0F49A22"
+    },
+    {
+      "Name": "Assembly-CSharp-firstpass.dll",
+      "Root": "GameManaged",
+      "Length": 763904,
+      "Sha256": "6C16778E0E4F0C79F16CCC424DD9589E9F8A964ACC63F15426F11040AFFD22D5"
+    },
+    {
+      "Name": "OEIFormats.dll",
+      "Root": "GameManaged",
+      "Length": 109056,
+      "Sha256": "9D325864B1311E08598143CCEA19B93497B668AE7294BBB49A104FFE94F132D7"
+    },
+    {
+      "Name": "OEICommon.dll",
+      "Root": "GameManaged",
+      "Length": 24576,
+      "Sha256": "03E10779F4ED9FB350E4CBD44F965685F266FC47C51DEC267B434DA0BC607E5D"
+    },
+    {
+      "Name": "BepInEx.dll",
+      "Root": "BepInExCore",
+      "Length": 128512,
+      "Sha256": "8255B28902886085C578B9E427D3073C97002DB85176D2090CDEDA90EF14CE70"
+    },
+    {
+      "Name": "0Harmony.dll",
+      "Root": "BepInExCore",
+      "Length": 204800,
+      "Sha256": "1A21CC03424FC82C3DD1346905D16494536B9595AE4162228D99FB7C285C1031"
+    },
+    {
+      "Name": "UnityEngine.UI.dll",
+      "Root": "GameManaged",
+      "Length": 221696,
+      "Sha256": "3A78832BB3087094BE59FBE726315FE0FCD03FFAA05A7F317FDF54B98F60C8B1"
+    }
+  ],
+  "ExternalRequirements": {
+    "BepInEx": "5.4.23.5 x64, HarmonyX 2.9.0.0",
+    "UnityModManager": "0.33.4, Harmony 2.2.2 CLR2",
+    "BuildSDK": "11.0.101",
+    "FrozenOctoberSourceSha256": "88451330B69F50E8D1717F497E665A11450572DA3FE910B4308BE6F19A585013"
+  },
+  "ConfigurationFiles": [
+    {
+      "Name": "org.jecs.tidesmod.coexistence.cfg",
+      "Sha256": "4A1B427B98A0CDF6F8717D148D5833F40CF21DB47C54BA5932456E14A8DFE498"
+    },
+    {
+      "Name": "org.jecs.tidesmod.companioncontent.cfg",
+      "Sha256": "B51DDF569980A80AD54394BEB8D463FEFF99BC24DC8E3C3F3EF6626560D385DE"
+    },
+    {
+      "Name": "org.jecs.tidesmod.core.cfg",
+      "Sha256": "E04C1597A4F5A09F2AE9B818A7D9BD76176E6EAD25253D377CCEBBD706212769"
+    },
+    {
+      "Name": "org.jecs.tidesmod.expandedparty.cfg",
+      "Sha256": "13F1DCE9730EFEB3677538AB8807AED3441E46647326828E9FD034D80A5DFE2F"
+    }
+  ]
+}

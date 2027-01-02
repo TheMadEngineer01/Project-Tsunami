@@ -1,0 +1,62 @@
+{
+  "StockArchive": {
+    "Version": "0.33.4",
+    "Sha256": "82E56D1BD935281F36796EF173160BFAF387EE3C361CD2922EB0009B1702E74A"
+  },
+  "ManagedSubdirectory": "TidesOfNumenera_Data/Managed/UnityModManager",
+  "StockFiles": [
+    {
+      "Member": "UnityModManagerInstaller/UnityModManager.dll",
+      "Target": "TidesOfNumenera_Data/Managed/UnityModManager/UnityModManager.dll",
+      "Length": 204800,
+      "Sha256": "C5ED5617457F597D7BEFB272F9FE311D7128C647FD427A114C197BEA13475239",
+      "AssemblyVersion": "0.33.4.0",
+      "Clr": "v2.0.50727"
+    },
+    {
+      "Member": "UnityModManagerInstaller/Harmony/2.2/0Harmony.dll",
+      "Target": "TidesOfNumenera_Data/Managed/UnityModManager/0Harmony.dll",
+      "Length": 909824,
+      "Sha256": "9611251F080E4855CD9D5FA54B5E56034DF25B70B374C49BA09550B08A1BF875",
+      "AssemblyVersion": "2.2.2.0",
+      "Clr": "v2.0.50727"
+    },
+    {
+      "Member": "UnityModManagerInstaller/dnlib.dll",
+      "Target": "TidesOfNumenera_Data/Managed/UnityModManager/dnlib.dll",
+      "Length": 1136128,
+      "Sha256": "54C7968CFBDDA0E9FDDFA0F844D2DBEF3BB3A5A4D2D7462D5413EAC3FD0614CA",
+      "AssemblyVersion": "3.1.0.0",
+      "Clr": "v2.0.50727"
+    },
+    {
+      "Member": "UnityModManagerInstaller/winhttp_x64.dll",
+      "Target": "winhttp.dll",
+      "Length": 26112,
+      "Sha256": "8C6CDBC38836DEE87E3368F5DE1994D7C0CCEBF29E4CE7ABA3C0981F9375412C",
+      "Architecture": "x64"
+    }
+  ],
+  "SourceProfiles": [
+    {
+      "Source": "Config.xml",
+      "Target": "TidesOfNumenera_Data/Managed/UnityModManager/Config.xml"
+    },
+    {
+      "Source": "doorstop_config.ini",
+      "Target": "doorstop_config.ini"
+    },
+    {
+      "Source": "Info.json",
+      "Target": "Mods/ProjectTsunami/Info.json"
+    }
+  ],
+  "ExcludedStockItems": [
+    "Archive-root 0Harmony.dll (2.4.3.0, CLR4)",
+    "UnityModManager installer and ancillary executables",
+    "Any legacy loader or third-party mod binaries",
+    "Other projects' mod payload and installer preferences"
+  ],
+  "MutatesBaseManagedFiles": false,
+  "ProfileStatus": "Torment 6.0.0 scoped dependencies. See installation notes for standalone and bridge variants."
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config Name="Torment: Tides of Numenera">
+  <Folder>Torment Tides of Numenera</Folder>
+  <ModsDirectory>Mods</ModsDirectory>
+  <ModInfo>Info.json</ModInfo>
+  <GameExe>TidesOfNumenera.exe</GameExe>
+  <EntryPoint>[Assembly-CSharp.dll]MainMenu.Awake:After</EntryPoint>
+  <StartingPoint>[Assembly-CSharp.dll]MainMenu.Awake:After</StartingPoint>
+  <MinimalManagerVersion>0.33.4</MinimalManagerVersion>
+  <HarmonyVersion>2.2</HarmonyVersion>
+</Config>

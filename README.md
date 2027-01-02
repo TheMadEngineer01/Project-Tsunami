@@ -1,58 +1,42 @@
-# Project Tsunami — The Last Castoff’s Toolkit
+# Project Tsunami — The Last Castoff’s Toolkit 6.0.0
 
-**5.1.0** • The Mad Engineer • Torment: Tides of Numenera 1.1.0 • Windows x64
+**The Mad Engineer** · Windows x64 Mono · [Download 6.0.0](https://github.com/TheMadEngineer01/Project-Tsunami/releases/tag/v6.0.0)
 
-At the main menu or during play, open the Toolkit with **Ctrl+F10** for BepInEx alone or **Ctrl+Alt+F9** for Unity Mod Manager (UMM) and Coexistence. You can also press **both controller bumpers together**. For emergency access, leave text entry and press **Ctrl+Shift+F10**.
+Choose your game and one loader layout. Each game has its own download. **Keep the original ZIP outside your game folder.** The files at the root of the archive are alternatives. Use the installation guide to select the right files.
 
-Five modules share one movable interface. Pin favorite pages on Overview or choose Search all.
+| Game and download | Guide | BepInEx / UMM | Open the Toolkit |
+|---|---|---|---|
+| [Torment: Tides of Numenera](https://github.com/TheMadEngineer01/Project-Tsunami/releases/download/v6.0.0/Infinity-Toolkit-6.0.0-Torment.zip) | [Setup](https://github.com/TheMadEngineer01/Project-Tsunami/blob/v6.0.0/Infinity/6.0.0/Guides/Torment.md) | 5.4.23.5 / 0.33.4 | Ctrl + F7 · Ctrl + F10 on BepInEx alone · Ctrl + Alt + F9 on UMM or coexistence |
 
-## Play both Wayward quests
+### The Last Castoff’s Toolkit
 
-In **Story**, turn on **Allow both Wayward quests** before speaking to Mother Temaz. Either Last Castoff can complete **Wayward Son** and **Wayward Daughter** in either order. Both positive slides can appear in the extended ending if you earn the corresponding outcomes. The setting starts off and persists across characters. Read the [Wayward instructions](USER-GUIDE.md#allow-both-wayward-quests) before starting.
+Use the Castoff desk to inspect companions, inventory, story and world state. Start with the optional first-playthrough settings to keep gameplay overrides disabled. The platform achievement page appears on Steam only.
 
-## Install one edition
+The Last Castoff offers two explicit presets. First keeps gameplay overrides and diagnostics off. Standard enables expanded gameplay and local diagnostics. The achievement page is specific to Steam.
 
-| What you use | Archive | Dependencies to obtain separately |
-| --- | --- | --- |
-| BepInEx | Project-Tsunami-5.1.0-BepInEx.zip | BepInEx 5.4.23.5 x64 Mono |
-| Unity Mod Manager | Project-Tsunami-5.1.0-Unity-Mod-Manager.zip | UMM 0.33.4, legacy Harmony 2.2.2.0 |
-| Both loaders | Project-Tsunami-5.1.0-Coexistence.zip | Both pinned loaders, BepInEx starts UMM, one Harmony provider |
+## Install or upgrade
 
-Read [Installation and removal](INSTALL.md) before copying anything. Keep backups of saves, settings and loader files outside the game. Export an older gameplay profile before upgrading. For coexistence use only the combined edition and install its marker last.
+1. Make a separate save, exit the game and back up existing mod files, settings, profiles and loader configuration.
+2. Download the game's ZIP and [SHA256SUMS.txt](https://github.com/TheMadEngineer01/Project-Tsunami/releases/download/v6.0.0/SHA256SUMS.txt). Compare the ZIP with its entry using Get-FileHash -Algorithm SHA256 in PowerShell.
+3. Read START-HERE.md. Supply the listed external loaders separately. Choose BepInEx, Unity Mod Manager (UMM) or Coexistence. Keep one active host and one Harmony provider.
+4. Use Install.tsv for manual placement or use the [optional offline staging helper](https://github.com/TheMadEngineer01/Project-Tsunami/releases/download/v6.0.0/Stage-Infinity.py) with Python 3.10 or newer. For Torment: Tides of Numenera, a fresh BepInEx stage uses the following command.
 
-## Start with a separate save
+    python Stage-Infinity.py Infinity-Toolkit-6.0.0-Torment.zip BepInEx NewStage --first
 
-Check your active party limit, then create a manual save in a new slot. Keep a pre-Crisis save. In Trial of Iron, use the Toolkit for inspection only. Training, inventory changes, Tides and story consequences can persist in subsequent saves. Removing mod files cannot reverse them.
+The helper creates a new folder. Apply the guide’s setup steps separately, preserve personal settings and add any pairing marker last. Confirm that one Toolkit opens before loading a save. For rollback, remove the marker first and restore the prior files, settings and pre-edit save together.
 
-- **The Last Castoff**, **Stat Pools** and **Abilities** separate current resources from purchased advances. The game decides which characters qualify.
-- **Inventory**, **Cyphers**, **Artifacts** and **Item catalog** offer different views of items and eligibility. Check recipients and quantities before confirming.
-- **Tides** shows five currents. Stage a change to one at a time. Dominance comes from the game.
-- **Exploration**, **Story** and combat pages expose supported actions and local information. Conversation repairs use the player's own installed data.
+## Shared controls
 
-## What the five modules do
+Use Ctrl + F7 for Infinity. Press Down to reach Infinity features, Right to enter the selected page and Left to return. Use Ctrl + Shift + Home for recovery. The narration controls use Windows voices. Support for store services depends on the running game and account.
 
-| Module | Function |
-| --- | --- |
-| Tideforge | Coordinates startup and loader selection. |
-| Wellspring | Provides the Toolkit, settings, profiles and diagnostics. |
-| Tides Unbound | Expands the party and checks extra positions at supported entrances. |
-| Convergence | Lets Aligern and Callistege travel together when eligible. |
-| Echoes of the Ninth World | Handles conversation repairs, banter timing and the optional Wayward topics in Story. |
+For Torment, add --first for a new profile with gameplay overrides disabled or --standard for the expanded defaults with local diagnostics. Preserve existing configurations.
 
-The panel offers six languages, [community XML translations](COMMUNITY_TRANSLATIONS.md), adjustable shortcuts, opacity, panel scaling and reading size. Controller support applies to the panel. The Steam Deck layout is a readability preset. Steam Deck hardware and Proton are unverified.
+## Source and notices
 
-## Help and limits
+- [Torment: Tides of Numenera · corresponding source](https://github.com/TheMadEngineer01/Project-Tsunami/releases/download/v6.0.0/Infinity-Toolkit-6.0.0-Torment-Source.zip)
 
-See the [player guide](USER-GUIDE.md) for controls and recovery, [compatibility](COMPATIBILITY.md) for supported setups and [changes in 5.1.0](CHANGELOG.md). Avoid forced travel, assuming a dismissed companion can return, or a rapid reload beside a conversation trigger. If someone cannot follow, reload your independent save. Increasing the party limit cannot reverse a scripted separation.
+Use the named distribution ZIP for installation. GitHub’s automatic source snapshots contain repository files. Each title retains its own license, third-party notices and credits.
 
-## Source and verification
+## Earlier versions
 
-The [source notice](SOURCE.md) identifies the source package and SHA-256 list for all three installers. Verify the named archives before use. See the [coverage register](SOURCE-SCOPE.json) and [bill of materials](SBOM.json) for included contributions and external dependencies.
-
-## Credits and license
-
-The Mad Engineer directed this independent project using OpenAI Codex and ChatGPT for code, interface text, translations, testing and documentation. Tyler (tcq) created TidesLoader. Shinkansen created the historical Cheat Engine table. Neither historical package is bundled. There is no official affiliation or endorsement.
-
-MPL-2.0 covers eligible software contributions. CC BY-SA 4.0 covers eligible public writing. Third-party rights remain with their holders.
-
-[License scope](LICENSE.md) · [Attribution](ATTRIBUTION.md) · [Third-party notices](THIRD-PARTY-NOTICES.md) · [Permissions](PERMISSIONS.md) · [Legal notice](LEGAL.md)
+The current 6.0.0 material is under [Infinity/6.0.0](https://github.com/TheMadEngineer01/Project-Tsunami/tree/v6.0.0/Infinity/6.0.0). The original project tree documents the [5.1.0 release](https://github.com/TheMadEngineer01/Project-Tsunami/tree/v5.1.0).

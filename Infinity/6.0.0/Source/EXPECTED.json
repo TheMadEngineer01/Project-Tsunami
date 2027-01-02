@@ -1,0 +1,48 @@
+{
+  "BepInEx": {
+    "BepInEx/config/org.jecs.tidesmod.coexistence.cfg": "4a1b427b98a0cdf6f8717d148d5833f40cf21db47c54ba5932456e14a8dfe498",
+    "BepInEx/config/org.jecs.tidesmod.companioncontent.cfg": "b51ddf569980a80ad54394beb8d463feff99bc24dc8e3c3f3ef6626560d385de",
+    "BepInEx/config/org.jecs.tidesmod.core.cfg": "e04c1597a4f5a09f2ae9b818a7d9bd76176e6ead25253d377ccebbd706212769",
+    "BepInEx/config/org.jecs.tidesmod.expandedparty.cfg": "13f1dce9730efeb3677538ab8807aed3441e46647326828e9fd034d80a5dfe2f",
+    "BepInEx/plugins/ProjectTsunami/Localization/de.xml": "3f73e7c633f5cca75495aadd8fa816e5ed70450c0e01616281af716637059ccf",
+    "BepInEx/plugins/ProjectTsunami/Localization/en.xml": "a9c5a456197346c1eb590fdde0d3e4fcc0ccf49c116f249ea9987b585c4c1e6a",
+    "BepInEx/plugins/ProjectTsunami/Localization/es-ES.xml": "1d0fce353f919197f5fa6ba550c9c027526dcac766b1566228c5f7d13d3908c2",
+    "BepInEx/plugins/ProjectTsunami/Localization/fr.xml": "d25c3748919ba067940f74e365030c9c75880174d1b4f26cf69a66aab609452a",
+    "BepInEx/plugins/ProjectTsunami/Localization/pl.xml": "6f19338a47139c496b4d4ef7e5b2a7f0b38fafbd30b294c8e71eaf4399aa98bd",
+    "BepInEx/plugins/ProjectTsunami/Localization/ru.xml": "ab245727b0daae65d445c234bc2db64645c474d1186cfa20691db04dc19f5a31",
+    "BepInEx/plugins/ProjectTsunami/ProjectTsunami.BepInEx.dll": "99c028341faf73d37e7a67e12a6846f54cf58ece44af6f9aeec9de7028d9e867",
+    "BepInEx/plugins/ProjectTsunami/ProjectTsunami.Runtime.dll": "62029dfb9654c04c167cc4fa3c847e3cc7dc513c1c7aa28e96a04b71e225f6db"
+  },
+  "Coexistence": {
+    "BepInEx/config/org.jecs.projecttsunami.coexistence.enabled": "439939f84c97709dba6ed9b323bc6e298de203fb1c4b1adf47744889d900db0f",
+    "BepInEx/plugins/ProjectTsunamiBridge/ProjectTsunami.LoaderCoexistence.dll": "36e15f52dc1fdc9d6b591c5c06aa983f28910c86c8118123ce24d1b883869cbf",
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.coexistence.cfg": "4a1b427b98a0cdf6f8717d148d5833f40cf21db47c54ba5932456e14a8dfe498",
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.companioncontent.cfg": "b51ddf569980a80ad54394beb8d463feff99bc24dc8e3c3f3ef6626560d385de",
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.core.cfg": "e04c1597a4f5a09f2ae9b818a7d9bd76176e6ead25253d377ccebbd706212769",
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.expandedparty.cfg": "13f1dce9730efeb3677538ab8807aed3441e46647326828e9fd034d80a5dfe2f",
+    "Mods/ProjectTsunami/Info.json": "11c719f5a160ae76ab57b1d50ba48a3a7e3239a3e304c56ff5f767aeeaf99be7",
+    "Mods/ProjectTsunami/Localization/de.xml": "3f73e7c633f5cca75495aadd8fa816e5ed70450c0e01616281af716637059ccf",
+    "Mods/ProjectTsunami/Localization/en.xml": "a9c5a456197346c1eb590fdde0d3e4fcc0ccf49c116f249ea9987b585c4c1e6a",
+    "Mods/ProjectTsunami/Localization/es-ES.xml": "1d0fce353f919197f5fa6ba550c9c027526dcac766b1566228c5f7d13d3908c2",
+    "Mods/ProjectTsunami/Localization/fr.xml": "d25c3748919ba067940f74e365030c9c75880174d1b4f26cf69a66aab609452a",
+    "Mods/ProjectTsunami/Localization/pl.xml": "6f19338a47139c496b4d4ef7e5b2a7f0b38fafbd30b294c8e71eaf4399aa98bd",
+    "Mods/ProjectTsunami/Localization/ru.xml": "ab245727b0daae65d445c234bc2db64645c474d1186cfa20691db04dc19f5a31",
+    "Mods/ProjectTsunami/ProjectTsunami.Runtime.dll": "62029dfb9654c04c167cc4fa3c847e3cc7dc513c1c7aa28e96a04b71e225f6db",
+    "Mods/ProjectTsunami/ProjectTsunami.UnityModManager.dll": "7dd404562ec02e1204c5ff0bee9501a3b567def4e5c1ae1789374e234b8b1fc2"
+  },
+  "UMM": {
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.coexistence.cfg": "4a1b427b98a0cdf6f8717d148d5833f40cf21db47c54ba5932456e14a8dfe498",
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.companioncontent.cfg": "b51ddf569980a80ad54394beb8d463feff99bc24dc8e3c3f3ef6626560d385de",
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.core.cfg": "e04c1597a4f5a09f2ae9b818a7d9bd76176e6ead25253d377ccebbd706212769",
+    "Mods/ProjectTsunami/Config/org.jecs.tidesmod.expandedparty.cfg": "13f1dce9730efeb3677538ab8807aed3441e46647326828e9fd034d80a5dfe2f",
+    "Mods/ProjectTsunami/Info.json": "11c719f5a160ae76ab57b1d50ba48a3a7e3239a3e304c56ff5f767aeeaf99be7",
+    "Mods/ProjectTsunami/Localization/de.xml": "3f73e7c633f5cca75495aadd8fa816e5ed70450c0e01616281af716637059ccf",
+    "Mods/ProjectTsunami/Localization/en.xml": "a9c5a456197346c1eb590fdde0d3e4fcc0ccf49c116f249ea9987b585c4c1e6a",
+    "Mods/ProjectTsunami/Localization/es-ES.xml": "1d0fce353f919197f5fa6ba550c9c027526dcac766b1566228c5f7d13d3908c2",
+    "Mods/ProjectTsunami/Localization/fr.xml": "d25c3748919ba067940f74e365030c9c75880174d1b4f26cf69a66aab609452a",
+    "Mods/ProjectTsunami/Localization/pl.xml": "6f19338a47139c496b4d4ef7e5b2a7f0b38fafbd30b294c8e71eaf4399aa98bd",
+    "Mods/ProjectTsunami/Localization/ru.xml": "ab245727b0daae65d445c234bc2db64645c474d1186cfa20691db04dc19f5a31",
+    "Mods/ProjectTsunami/ProjectTsunami.Runtime.dll": "62029dfb9654c04c167cc4fa3c847e3cc7dc513c1c7aa28e96a04b71e225f6db",
+    "Mods/ProjectTsunami/ProjectTsunami.UnityModManager.dll": "7dd404562ec02e1204c5ff0bee9501a3b567def4e5c1ae1789374e234b8b1fc2"
+  }
+}

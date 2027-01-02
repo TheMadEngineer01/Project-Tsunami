@@ -1,0 +1,21 @@
+{
+  "author": "The Mad Engineer",
+  "distributions": [
+    {
+      "bytes": 439021,
+      "members": 39,
+      "name": "Infinity-Toolkit-6.0.0-Torment.zip",
+      "sha256": "913fb1f81a681580838ed489631db7c465b0b6f9cbebdf4b7057e2d0bb6be251"
+    }
+  ],
+  "source": [
+    {
+      "bytes": 497996,
+      "members": 157,
+      "name": "Infinity-Toolkit-6.0.0-Torment-Source.zip",
+      "sha256": "2144be54431f99297de8fd2f7122000f4471dd91c3c929a2903f282194c9e997"
+    }
+  ],
+  "tag": "v6.0.0",
+  "version": "6.0.0"
+}
